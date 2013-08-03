@@ -4,4 +4,4 @@ The Orchard Forums module introduces the ability to create a highly extensible s
 
 ### Setup
 
-[Installation](https://github.com/Jetski5822/NGM.Forum/wiki/Installation)
+* [Installation](https://github.com/Jetski5822/NGM.Forum/wiki/Installation)
