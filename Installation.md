@@ -6,8 +6,9 @@ or
 
 2. Install the code directly in to your module folder.
 
-cd C:\orchard\src\Orchard.Web\Modules
-git clone https://github.com/Jetski5822/NGM.Forum.git
+`cd C:\orchard\src\Orchard.Web\Modules`
+
+`git clone https://github.com/Jetski5822/NGM.Forum.git`
 
 Click up the Orchard Admin Module screen, and click Enable of the feature "Forums".
 
