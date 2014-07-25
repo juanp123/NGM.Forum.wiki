@@ -1,4 +1,5 @@
-- [ ] Review security
+- [ ] Review security - either add content item permissions (and enable the module as a dependency) or remove it
 - [ ] Review use of editor views on the front end
-- [ ] Testing
+- [ ] More testing
+- [ ] Performance and cachign
 - [ ] Refactor inappropriate posts to be keyed by user name rather than id (?)
