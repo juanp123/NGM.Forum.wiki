@@ -3,3 +3,7 @@
 - [ ] More testing
 - [ ] Performance and cachign
 - [ ] Refactor inappropriate posts to be keyed by user name rather than id (?)
+
+NICE TO HAVE:
+
+- [ ] Permissions to control which forums a user can post to.  As-is a user can have permission to post to all forums or none.
