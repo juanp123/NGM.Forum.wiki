@@ -1,4 +1,4 @@
-- [ ] Review security - either add content item permissions (and enable the module as a dependency) or remove it
+- [ x ] Review security - removed the general orchard permissions and added forums specific permissions for finer control over who does what.
 - [ ] Review use of editor views on the front end
 - [ ] More testing
 - [ ] Performance and cachign
