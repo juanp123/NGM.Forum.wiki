@@ -7,6 +7,7 @@
 - [ ] More testing
 - [ ] Performance and caching
 - [ ] Refactor inappropriate posts to be keyed by user name rather than id (?)
+       - will leave as is, although not as efficient, it removes the dependency on user name
 
 NICE TO HAVE:
 
