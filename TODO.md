@@ -1,8 +1,8 @@
 - [x] Review security - removed the general orchard permissions and added forums specific permissions for finer control over who does what.
 - [x] Review use of editor views on the front end  
             - As of 1.8 there is no easy way to make alts and re-style the parts like on the front-end
-             https://orchard.codeplex.com/discussions/434112
-             https://orchard.codeplex.com/workitem/19479
+            - https://orchard.codeplex.com/discussions/434112
+            - https://orchard.codeplex.com/workitem/19479
             - restyled using an named alt in placement info.
 - [x] Refactor inappropriate posts to be keyed by user name rather than id (?)
        - will leave as is, although not as efficient, it removes the dependency on user name
