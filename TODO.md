@@ -6,7 +6,9 @@
        - restyled using a named alt in placement info within a rule matching the content type
 - [x] Refactor inappropriate posts to be keyed by user name rather than id (?)
        - will leave as is, although not as efficient, it removes the dependency on user name
-- [ ] Performance and caching
+- [x] Performance and caching
+       - seems adequate for now but haven't tested with lots of data.  Most page loads are 200ms to 500ms
+         running on SQLCE and localhost.
 - [ ] More testing
 
 NICE TO HAVE:
