@@ -7,11 +7,13 @@
 - [x] Refactor inappropriate posts to be keyed by user name rather than id (?)
        - will leave as is, although not as efficient, it removes the dependency on user name
 - [x] Performance and caching
-       - seems adequate for now but haven't tested with lots of data.  Most page loads are 200ms to 500ms
-         running on SQLCE and localhost.
+       - seems adequate as-is but haven't tested with lots of data.  Most page loads are 200ms to 500ms
+         running on SQLCE and a low memory/slow localhost.
 - [ ] More testing
 - [ ] Import/Export not up to date
+- [ ] 
 
 NICE TO HAVE:
 - [ ] Filter the inappropriate posts based on user permission (i.e. view all or only 'own' if forum owner )
+      - currently anyone with moderator/admin permissions can review inappropriate posts for all forums
 - [ ] Permissions to control which forums a user can post to.  As-is a user can have permission to post to all forums or none.
