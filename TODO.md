@@ -10,6 +10,7 @@
        - seems adequate for now but haven't tested with lots of data.  Most page loads are 200ms to 500ms
          running on SQLCE and localhost.
 - [ ] More testing
+- [ ] Import/Export not up to date
 
 NICE TO HAVE:
 - [ ] Filter the inappropriate posts based on user permission (i.e. view all or only 'own' if forum owner )
