@@ -9,9 +9,9 @@
 - [x] Performance and caching
        - seems adequate as-is but haven't tested with lots of data.  Most page loads are 200ms to 500ms
          running on SQLCE and a low memory/slow localhost.
-- [ ] More testing
+- [x] More testing -- bug free (?)
 - [ ] Import/Export not up to date
-- [ ] 
+
 
 NICE TO HAVE:
 - [ ] Filter the inappropriate posts based on user permission (i.e. view all or only 'own' if forum owner )
