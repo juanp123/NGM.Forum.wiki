@@ -8,7 +8,7 @@ or
 
 `cd C:\orchard\src\Orchard.Web\Modules`
 
-`git clone https://github.com/Jetski5822/NGM.Forum.git`
+`git clone https://github.com/jon123/NGM.Forum.git`
 
 Click up the Orchard Admin Module screen, and click Enable of the feature "Forums".
 
