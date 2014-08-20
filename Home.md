@@ -12,17 +12,17 @@ Once a forums home page is made, add some categories to it.  The categories grou
 The basic structure is as follows
 
 * Forums Home Page
-* * Category1
-* * * Forum1
-* * * * Thread1
-----* Post1
-----* Post2
---* Forum2
----* [...]
--* Category2
---* Forum3
---* Forum4
-       [...]
+     - Category1
+          - Forum1
+               - Thread1
+                    - Post1
+                    - Post2
+          - Forum2
+          - [...]
+      - Category2
+          - Forum3
+          - Forum4
+          - [...]
 
 Once this is setup the forums are ready for use, minus setting user permissions.
 
