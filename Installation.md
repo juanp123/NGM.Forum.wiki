@@ -1,10 +1,8 @@
 Installing this module can be done in two ways,
 
-1. Install the module direct from the [Orchard Gallery](http://gallery.orchardproject.net/List/Modules/Orchard.Module.NGM.Forum) using the [Orchard Packaging Module](http://docs.orchardproject.net/Documentation/Installing-and-upgrading-modules) 
+This version of the module is currently not in the gallery and therefore can only be installed from source.
 
-or 
-
-2. Install the code directly in to your module folder.
+1. Install the code directly in to your module folder.
 
 `cd C:\orchard\src\Orchard.Web\Modules`
 
