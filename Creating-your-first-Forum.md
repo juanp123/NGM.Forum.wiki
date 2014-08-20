@@ -31,20 +31,22 @@ General users require "Create threads and posts" permission.  Add this permissio
 If a custom role is made for general forum users, make sure the role also has 'Access site front-end' permission, found under "Orchard.Framework Feature".
 
 ###Moderator/Administrative Permission
-In the list of permissions there are 'own' and regular permissions.  "Own" type permissions allows user to make and manage (do the permission's action) in their own forums versus the regular type of permissions that allows a user to make and manage all forums.
+In the list of permissions there are 'own' and regular permissions.  "Own" type permissions allows user to make and manage (do the permission's action) in their own forums versus the regular type of permissions that allows a user to make and manage all forums.  A typical Role that allows a user to own their own forum would select all the 'own' permissions plus the 'Create threads and posts'.
 
+###Permissions in General
 What most permissions do is self apparent but special note should be made of the following:
 
 Edit of posts: this permission is optional and should only be given if it is desired that users can edit their posts in a forum.  The forums will work perfectly well without editing abilities.
 
-Moderate inappropriate posts: also requires "Access admin panel" permissions, found under "Orchard.Framework Feature".
+Moderate inappropriate posts: This permission can be given to any user and allows them to administer the list of posts and threads reported by other users. To administer the list the user must also be able to see the thread and posts in the forum so ensure they have permission to see the front-end as well.  This permission also requires "Access admin panel" permissions, found under "Orchard.Framework Feature".
 
+The forum module allows for many forums home pages. For instance on one site there could be many forum home pages such as both an 'Automotive Repair' page and a 'Small Appliance Repair' page, each with their own set of forums.  If a user has 'Manage forums' permissions, it applies to all forums. The current permissions setup do not allow giving a user permission for only a specific forum.
 
+##Moderating Posts
+General forum users can report inappropriate posts and threads.  A special section in the dashboard shows a list of all posts and threads reported by the users. User reports contain a user submitted description of why the post is inappropriate.
 
+Moderators (users with appropriate permissions), via the dashboard, can view the individual reports and decide if the post or thread is truly inappropriate and enter appropriate notes as necessary.  If marked as inappropriate, the posts are hidden from general view but remain viewable by moderators.  
 
+  
 
-
-
-
-
-Filling in the relevant details will create a forum. From here you can navigate to that forum and start creating threads.
+All inappropriate reports go into one common list.  The reports are not filtered per forum.  Having one common list allows anyone with 'Moderate inappropriate post" permissions to contribute to moderating reports in any forum.   The ability to allow a specific user to moderate only specific forums is not a currently implemented feature.
