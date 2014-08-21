@@ -72,7 +72,7 @@ It is anticipated that many orchard systems will have user with preferred cultur
 
 
 ### Setup
-* [Theming](https://github.com/Jetski5822/NGM.Forum/wiki/Theming)
+* [Theming](https://github.com/jon123/NGM.Forum/wiki/Theming)
 
 ### Advanced Concepts
 
