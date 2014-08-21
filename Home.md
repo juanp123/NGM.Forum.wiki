@@ -64,10 +64,12 @@ Users can subscribe to threads.  Subscribed threads appear in a list allowing th
 
 The new post notification message is customizable via a template found in the dashboard under the forum menu.  The text of the notification can be changed and optional token injected into the text, such as site name, thread url, etc.  
 
-If your orchard system has user profiles with the user's preferred culture, the notification will be sent in their preferred language. The notification message is translatable in a po file.  See 'extension points' for more information
+If your orchard system has user profiles with the user's preferred culture, the notification will be sent in their preferred language. The notification message is translatable in a po file.  If the .po file contains a translation for the user's preferred culture, the subscription will be sent in that language otherwise the default site culture will be used.  See 'extension points' below for more information
 
 ##Extension Points
-It is anticipated that many orchard systems will have user with preferred culture (language) and preferred time zone.   The forums themself do not add this functionality to the user but instead are made to be integrateable when the functionality exists. There are two implemented interfaces, one for user's preferred culture and another for the user's preferred time zone that are made specifically for easy integration. The implementation of these interfaces by default returns UTC as the time zone and the sites default culture. To integrate your own user's preferences, inject your own service for timezone/culture into the classes and return your user specific values instead of the defaults.
+It is anticipated that many orchard systems will have user with preferred culture (language) and preferred time zone.   The forums themself do not add this functionality to the user but instead are made to be easily integrateable when the functionality exists. There are two implemented interfaces, one for user's preferred culture and another for the user's preferred time zone that are made specifically for this purpose. The implementation of these interfaces by default returns UTC as the time zone and the sites default culture. To integrate your own user's preferences, inject your own service for timezone/culture into the classes and return your user specific values instead of the defaults.  
+
+
 
 ### Setup
 * [Theming](https://github.com/Jetski5822/NGM.Forum/wiki/Theming)
