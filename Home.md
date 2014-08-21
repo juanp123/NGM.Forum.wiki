@@ -80,7 +80,7 @@ It is anticipated that many orchard systems will have user with preferred cultur
 * Creating a Forum with no standard parts
 
 ### Integrate external modules
-
+*This modules are from the original NGM.Forum and in theory should work with this branch of the forum but have not been tested.
 * Using NGM.Favorite
 * Using NGM.ContentViewCounter
 * Using NGM.VoteUpDown
