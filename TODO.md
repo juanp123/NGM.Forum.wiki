@@ -16,4 +16,4 @@
 NICE TO HAVE:
 - [ ] Filter the inappropriate posts based on user permission (i.e. view all or only 'own' if forum owner )
       - currently anyone with moderator/admin permissions can review inappropriate posts for all forums
-- [ ] Permissions to control which forums a user can post to.  As-is a user can have permission to post to all forums or none.
+- [ ] Permissions to control which forums a user can post to.  As-is a user have permission to post to all forums or none.
