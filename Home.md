@@ -33,6 +33,9 @@ There are some limitations regarding permissions and administration so verify th
 ##Permissions 
 Permissions in this module are changed from the original NGM.Forum module.  The permissions are specific to the forums (rather than general to orchard), allowing a finer grain of control over who does what.
 
+##Editor Type
+The threads and posts can be customized to use an html editor or a plain text editor.  To configure this option select the content item that is used for the posts and set the PostPart's Flavor settings to either 'html' or 'text'.  Note that a version of TinyMCE is included directly in the forums (not Orchard's) as the default html editor.  As of 1.7.x Orchard is many versions behind the latest versions of TinyMCE hence why it was included. If you wish to use a different html editor it should be simple enough to change with some simple coding. 
+
 ###User Permission
 General users require "Create threads and posts" permission.  Add this permission to the authenticated user role to allow authenticated users to make threads and posts in the forums.
 
